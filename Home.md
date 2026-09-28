@@ -52,9 +52,3 @@ KODEX implementiert echte Kryptografie im Client über die standardisierte **Web
 * **GCM-Integritätsprüfung:** Manipulierte Blöcke oder falsche Passwörter schlagen kryptografisch fehl, anstatt fehlerhafte Daten zu liefern[cite: 1].
 
 ---
-
-## 🗺️ Roadmap & Entwicklungsstand
-
-* [x] **Phase 1: Web Beta (v0.1.0-beta)** — Vollständiger Block-Editor, Datenbanken, Formel-Engine, WebCrypto-Tresor, P2P/Broadcast-Kollaborationsräume[cite: 1].
-* [ ] **Phase 2: Mobile App (In Entwicklung)** — Native App für Android & iOS mit flüssiger Gestenbedienung und lokaler Dateisystem-Anbindung.
-* [ ] **Phase 3: Erweiterte Synchronisation** — P2P-Sync und optionales Lightweight-Relay für geräteübergreifende Synchronisation ohne zentrale Cloud.
